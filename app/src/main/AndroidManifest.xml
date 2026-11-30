@@ -9,6 +9,8 @@
     <!-- Normal permissions: no runtime prompt. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Opt-in foreground approximate location, never required for live audio. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
 
     <!-- Paired Bluetooth headset microphone support; no scan/location permission. -->

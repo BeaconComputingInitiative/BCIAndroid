@@ -13,6 +13,9 @@ import android.content.*
 import android.content.pm.PackageManager
 import android.graphics.Color
 import android.graphics.Typeface
+import android.location.Location
+import android.location.LocationListener
+import android.location.LocationManager
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
 import android.net.Uri
@@ -253,6 +256,8 @@ class MainActivity : Activity() {
     }
 
     override fun onPause() {
+        stopLocalLocation()
+        localLocationText?.text = "Location not requested • local only"
         spectrumView
             ?.onPause()
 
@@ -281,6 +286,15 @@ class MainActivity : Activity() {
             permissions,
             grantResults
         )
+
+        if (requestCode == REQUEST_LOCAL_LOCATION) {
+            localLocationText?.text = if (checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
+                "Permission granted • tap GET LOCATION to request a fix"
+            } else {
+                "Location permission denied • broadcasting unaffected"
+            }
+            return
+        }
 
         if (requestCode == REQUEST_MICROPHONE) {
             renderSnapshot()
@@ -804,7 +818,72 @@ class MainActivity : Activity() {
         renderSnapshot()
     }
 
+    private var localLocationText: TextView? = null
+    private var localLocationListener: LocationListener? = null
+    private val localLocationHandler = Handler(Looper.getMainLooper())
+    private val localLocationTimeout = Runnable {
+        stopLocalLocation()
+        localLocationText?.text = "Location unavailable • no fix within 15 seconds"
+    }
+
+    private fun stopLocalLocation() {
+        localLocationHandler.removeCallbacks(localLocationTimeout)
+        val listener = localLocationListener
+        localLocationListener = null
+        if (listener != null) {
+            runCatching {
+                (getSystemService(LOCATION_SERVICE) as LocationManager).removeUpdates(listener)
+            }
+        }
+    }
+
+    @Suppress("DEPRECATION")
+    private fun requestLocalLocation() {
+        stopLocalLocation()
+        // Request if and only if the foreground operator taps the control.
+        // Coarse permission only; never publish, persist or attach to captions.
+        if (checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(arrayOf(Manifest.permission.ACCESS_COARSE_LOCATION), REQUEST_LOCAL_LOCATION)
+            return
+        }
+        val manager = getSystemService(LOCATION_SERVICE) as LocationManager
+        val provider = LocationManager.NETWORK_PROVIDER
+        if (!runCatching { manager.isProviderEnabled(provider) }.getOrDefault(false)) {
+            localLocationText?.text = "Approximate location provider unavailable • check Android location settings"
+            return
+        }
+        val listener = object : LocationListener {
+            override fun onLocationChanged(location: Location) {
+                if (localLocationListener !== this) return
+                stopLocalLocation()
+                localLocationText?.text = String.format(
+                    Locale.US,
+                    "Approximate location • %.2f°, %.2f° • accuracy ~%.0f m • local only",
+                    location.latitude, location.longitude, location.accuracy
+                )
+            }
+            override fun onProviderDisabled(provider: String) {
+                if (localLocationListener !== this) return
+                stopLocalLocation()
+                localLocationText?.text = "Location provider disabled"
+            }
+            override fun onProviderEnabled(provider: String) {}
+            override fun onStatusChanged(provider: String?, status: Int, extras: Bundle?) {}
+        }
+        localLocationListener = listener
+        localLocationText?.text = "Requesting approximate location • local only"
+        try {
+            manager.requestSingleUpdate(provider, listener, Looper.getMainLooper())
+            localLocationHandler.postDelayed(localLocationTimeout, 15_000L)
+        } catch (_: Exception) {
+            stopLocalLocation()
+            localLocationText?.text = "Location request unavailable"
+        }
+    }
+
     private fun buildMonitorScreen(): ScrollView {
+        stopLocalLocation()
+        localLocationText = null
         stateText = null
         permissionText = null
         levelText = null
@@ -1144,6 +1223,16 @@ class MainActivity : Activity() {
             muted
         )
         broadcastCard.addView(networkText)
+
+        localLocationText = textView("Location not requested • local only", 12f, muted)
+        broadcastCard.addView(localLocationText)
+        broadcastCard.addView(Button(this).apply {
+            text = "GET APPROXIMATE LOCATION"
+            setTextColor(primaryText)
+            typeface = uiTypeface
+            setBackgroundColor(panel)
+            setOnClickListener { requestLocalLocation() }
+        })
 
         broadcastStatusText = textView(
             "OFFLINE",
@@ -2523,6 +2612,7 @@ class MainActivity : Activity() {
         private const val NETWORK_REFRESH_MS = 1_000L
         private const val REQUEST_MICROPHONE = 100
         private const val REQUEST_BLUETOOTH_CONNECT = 101
+        private const val REQUEST_LOCAL_LOCATION = 102
         private const val PREFS_NAME =
             "bciwhisper_permissions"
         private const val KEY_MICROPHONE_PROMPTED =
