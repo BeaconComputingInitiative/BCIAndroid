@@ -177,6 +177,57 @@ class MainActivity : Activity() {
         setContentView(buildShell())
         showScreen(Screen.MONITOR)
         maybeRequestMicrophonePermissionOnce()
+        if (BuildConfig.DEBUG) offerUsbPublisherProvisioning()
+    }
+
+    /**
+     * Debug-only USB provisioning. No intent extras, exported receiver or
+     * shared-storage key file. Authorized ADB run-as writes the private file.
+     * Import if and only if the operator approves a valid staged credential.
+     */
+    private fun offerUsbPublisherProvisioning() {
+        if (!BuildConfig.DEBUG) return
+        val staged = java.io.File(noBackupFilesDir, "bci-publisher-import.once")
+        if (!staged.exists()) return
+        val token = try {
+            if (!staged.isFile || staged.length() !in 1L..4096L) null
+            else staged.inputStream().use { input ->
+                val buffer = ByteArray(4097)
+                var offset = 0
+                while (offset < buffer.size) {
+                    val count = input.read(buffer, offset, buffer.size - offset)
+                    if (count < 0) break
+                    offset += count
+                }
+                val value = if (offset <= 4096) String(buffer, 0, offset, Charsets.UTF_8).trim() else ""
+                buffer.fill(0)
+                value.takeIf { it.isNotEmpty() && it.all { ch -> ch.code in 33..126 } }
+            }
+        } catch (_: Exception) {
+            null
+        }
+        // Never retain a plaintext staging file while waiting for approval.
+        if (!staged.delete() || token == null) {
+            Toast.makeText(this, "USB credential import rejected. Retry from your workstation.", Toast.LENGTH_LONG).show()
+            return
+        }
+        android.app.AlertDialog.Builder(this)
+            .setTitle("BCI • USB publisher provisioning")
+            .setMessage("Import the credential staged by your authorized USB workstation into Android Keystore? This will replace the stored publisher key. Broadcasting will not start.")
+            .setPositiveButton("IMPORT KEY") { _, _ ->
+                val saved = runCatching {
+                    publisherCredentials.save(token)
+                    publisherCredentials.read() == token
+                }.getOrDefault(false)
+                publisherCredentialConfigured = publisherCredentials.isConfigured()
+                tokenEdit?.text?.clear()
+                renderPublisherCredentialState()
+                renderSnapshot()
+                Toast.makeText(this, if (saved) "Publisher key secured by Android Keystore." else "Publisher key import failed.", Toast.LENGTH_LONG).show()
+            }
+            .setNegativeButton("CANCEL", null)
+            .setCancelable(false)
+            .show()
     }
 
     override fun onStart() {
