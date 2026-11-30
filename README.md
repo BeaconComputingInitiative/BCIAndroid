@@ -6,7 +6,7 @@
 Native Android audio monitoring, retained recordings, offline transcription and authenticated live publishing. This is the canonical mobile repository; the desktop project is [BCIWhisper](https://github.com/BeaconComputingInitiative/BCIWhisper).
 
 **Developer:** Chance Joaquin Boone · **Developer Seal:** CJB-DEV-2026  
-**Current source:** `6.0-android-alpha20` · ARM64 · Android 9 / API 28 minimum
+**Current source:** `6.0-android-alpha21` · ARM64 · Android 9 / API 28 minimum
 
 ## Download and status
 
@@ -27,6 +27,17 @@ Alpha 20 is an experimental debug build. GitHub currently marks its release as a
 | `contracts/` | Machine-readable and human-readable cross-language contracts |
 
 The capture contract is 44.1 kHz mono PCM16. RAW audio remains separate from reconstructed/mastered derivatives. Recording retention requires 15 seconds of confirmed lock. Live operation is operator initiated and requires a publisher credential.
+
+## Alpha 21 shared gateway
+
+The Alpha 21 candidate routes Android audio and native captions to the existing desktop service:
+`wss://bciwhisper-live.onrender.com/api/v1/publish/bciwhisper-main`.
+Public player: https://bciwhisper-live.onrender.com/player.
+Requires shared gateway v1.3.0 or later. Stop desktop Go Live before Android Go Live;
+the gateway permits one publisher at a time. Enter the shared gateway publisher token
+in the Android credential UI; never embed it in an APK. Alpha 20 and its independent
+gateway remain available for rollback. Alpha 21 APK and SHA-256 are published as a
+prerelease if and only if Android CI succeeds.
 
 ## Build from source
 

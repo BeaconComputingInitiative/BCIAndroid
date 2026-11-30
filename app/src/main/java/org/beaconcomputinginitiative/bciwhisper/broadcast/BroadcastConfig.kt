@@ -8,19 +8,19 @@ package org.beaconcomputinginitiative.bciwhisper.broadcast
 
 object BroadcastConfig {
     const val STREAM_ID =
-        "bciandroid-main"
+        "bciwhisper-main"
 
     const val OUTPUT_CODEC =
         "mp3"
 
     const val PUBLIC_PLAYER_URL =
-        "https://bciandroid-live.onrender.com/"
+        "https://bciwhisper-live.onrender.com/player"
 
     const val STREAM_URL =
-        "https://bciandroid-live.onrender.com/live/bciandroid-main"
+        "https://bciwhisper-live.onrender.com/live/bciwhisper-main"
 
     const val PUBLISH_URL =
-        "wss://bciandroid-live.onrender.com/api/v1/publish/bciandroid-main"
+        "wss://bciwhisper-live.onrender.com/api/v1/publish/bciwhisper-main"
 
     const val PUBLISHER_ID =
         "bciwhisper-android"

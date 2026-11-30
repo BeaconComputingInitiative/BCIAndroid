@@ -234,47 +234,34 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p out
-          cp app/build/outputs/apk/debug/app-debug.apk             out/BCIWhisper-v6.0-Android-alpha20-debug.apk
+          cp app/build/outputs/apk/debug/app-debug.apk             out/BCIWhisper-v6.0-Android-alpha21-debug.apk
           (
             cd out
-            sha256sum BCIWhisper-v6.0-Android-alpha20-debug.apk               > BCIWhisper-v6.0-Android-alpha20-debug.apk.sha256
+            sha256sum BCIWhisper-v6.0-Android-alpha21-debug.apk               > BCIWhisper-v6.0-Android-alpha21-debug.apk.sha256
           )
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: BCIWhisper-Android-alpha20
+          name: BCIWhisper-Android-alpha21
           path: out/*
           if-no-files-found: error
           retention-days: 14
 
-      - name: Publish Alpha 20 GitHub release
+      - name: Publish Alpha 21 GitHub prerelease
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          TAG="android-v6.0-alpha20"
-          APK="out/BCIWhisper-v6.0-Android-alpha20-debug.apk"
-          HASH="out/BCIWhisper-v6.0-Android-alpha20-debug.apk.sha256"
-
+          TAG="android-v6.0-alpha21"
+          APK="out/BCIWhisper-v6.0-Android-alpha21-debug.apk"
+          HASH="out/BCIWhisper-v6.0-Android-alpha21-debug.apk.sha256"
+          test -s "$APK" && test -s "$HASH"
+          (cd out && sha256sum -c "$(basename "$HASH")")
           if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
-            gh release upload "$TAG" "$APK" "$HASH"               --clobber               --repo "${{ github.repository }}"
-          else
-            gh release create "$TAG" "$APK" "$HASH"               --repo "${{ github.repository }}"               --target "${{ github.sha }}"               --title "BCIWhisper Android v6.0 Alpha 20"               --notes "BCIAndroid Alpha 20 verbose core-contract and robust-error-handling build. Developer Seal: CJB-DEV-2026."
+            echo "[HOLD] Alpha 21 release already exists; preserve published artifact."
+            exit 1
           fi
-
-          # Alpha 20 becomes the authoritative current release only after its
-          # APK and SHA assets exist successfully.
-          gh release edit "$TAG"             --latest             --repo "${{ github.repository }}"
-
-          # User-authorized release cleanup. Delete the previous three release
-          # objects after Alpha 20 is safely published. Tags are intentionally
-          # retained for source-history traceability.
-          for OLD_TAG in             android-v6.0-alpha19             android-v6.0-alpha18             android-v6.0-alpha17
-          do
-            if gh release view "$OLD_TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
-              gh release delete "$OLD_TAG"                 --yes                 --repo "${{ github.repository }}"
-            fi
-          done
+          gh release create "$TAG" "$APK" "$HASH" --repo "${{ github.repository }}" --target "${{ github.sha }}" --prerelease --title "BCIWhisper Android v6.0 Alpha 21" --notes "Shared bciwhisper-main stream and native Android captions. Developer Seal: CJB-DEV-2026. Debug build; physical-device acceptance pending. Stop the desktop publisher before starting Android. Existing releases retained."

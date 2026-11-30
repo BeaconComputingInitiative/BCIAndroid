@@ -29,8 +29,8 @@ android {
         applicationId = "org.beaconcomputinginitiative.bciwhisper"
         minSdk = 28
         targetSdk = 36
-        versionCode = 20
-        versionName = "6.0-android-alpha20"
+        versionCode = 21
+        versionName = "6.0-android-alpha21"
 
         ndk {
             abiFilters += listOf("arm64-v8a")

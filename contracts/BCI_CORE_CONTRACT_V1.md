@@ -166,7 +166,7 @@ Canonical public-broadcast identity:
 
 ```text
 protocol     bci-broadcast-v1
-stream       bciandroid-main
+stream       bciwhisper-main
 publisher    bciwhisper-android
 input codec  pcm_s16le
 input rate   44100 Hz
@@ -200,7 +200,7 @@ Required semantic fields:
 - `decodeMs`: Whisper decode duration in milliseconds;
 - `final`: whether the segment is final.
 
-The gateway converts these messages into SSE `transcript` events.
+The shared BCIWhisper gateway (v1.3.0 or later) accepts finalized Android `transcript` messages and exposes their text via its rolling `/api/v1/captions` feed. Both desktop and Android publish to `wss://bciwhisper-live.onrender.com/api/v1/publish/bciwhisper-main`; only one publisher may be active. The separate legacy Android gateway retains its `bciandroid-main` default and SSE `transcript` events for rollback/local testing. Android must use the shared gateway publisher credential, provisioned in its encrypted credential store.
 
 Transcript traffic is lower priority than audio. Under network backpressure, caption messages are discarded before live PCM.
 

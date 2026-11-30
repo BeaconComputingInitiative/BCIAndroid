@@ -144,7 +144,7 @@
   },
   "broadcast": {
     "protocol": "bci-broadcast-v1",
-    "streamId": "bciandroid-main",
+    "streamId": "bciwhisper-main",
     "publisherId": "bciwhisper-android",
     "publisherTransport": "authenticated WebSocket",
     "inputCodec": "pcm_s16le",
@@ -162,7 +162,10 @@
         "outputCodec"
       ],
       "rule": "Android may enter LIVE only after structurally parsing hello_ack and verifying protocol, streamId, inputCodec, and outputCodec against this contract."
-    }
+    },
+    "legacyGatewayStreamId": "bciandroid-main",
+    "publicOrigin": "https://bciwhisper-live.onrender.com",
+    "singlePublisher": true
   },
   "transcript": {
     "transportFromAndroid": "authenticated publisher WebSocket JSON message",
@@ -199,7 +202,14 @@
         "type": "boolean"
       }
     },
-    "priorityRule": "Transcript delivery is lower priority than live PCM. Under WebSocket backpressure, transcript messages are dropped before audio."
+    "priorityRule": "Transcript delivery is lower priority than live PCM. Under WebSocket backpressure, transcript messages are dropped before audio.",
+    "sharedGateway": {
+      "minimumVersion": "1.3.0",
+      "transportToBrowser": "bounded polling feed",
+      "eventName": "transcript",
+      "endpoint": "/api/v1/captions",
+      "rule": "Shared gateway accepts authenticated finalized Android segments and maps text to its rolling feed; desktop and Android share one active publisher. Legacy SSE endpoints remain for the independent rollback gateway."
+    }
   },
   "robustErrorHandling": {
     "owner": "kotlin",

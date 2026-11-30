@@ -362,7 +362,17 @@ require(
     f"Android publisher id {publisher_id} does not match core contract {contract_broadcast['publisherId']}",
 )
 require(protocol == gateway_protocol, f"protocol mismatch: Android={protocol}, gateway={gateway_protocol}")
-require(stream_id == gateway_stream, f"stream id mismatch: Android={stream_id}, gateway={gateway_stream}")
+# The checked-in Android gateway is the legacy rollback implementation.
+# The deployed shared gateway is independently qualified in BCIWhisper.
+require(gateway_stream == contract_broadcast["legacyGatewayStreamId"], "legacy gateway stream id changed")
+require(stream_id == "bciwhisper-main", "shared stream id must remain bciwhisper-main")
+require(contract_broadcast["singlePublisher"] is True, "shared gateway is single-publisher")
+origin = contract_broadcast["publicOrigin"]
+require(origin == "https://bciwhisper-live.onrender.com", "unexpected shared gateway origin")
+require(kotlin_const_string(broadcast_config, "PUBLISH_URL") == origin.replace("https://", "wss://", 1) + "/api/v1/publish/" + stream_id, "shared publisher URL mismatch")
+require(kotlin_const_string(broadcast_config, "STREAM_URL") == origin + "/live/" + stream_id, "shared audio URL mismatch")
+require(kotlin_const_string(broadcast_config, "PUBLIC_PLAYER_URL") == origin + "/player", "shared player URL mismatch")
+require(core_contract["transcript"]["sharedGateway"]["endpoint"] == "/api/v1/captions", "shared caption endpoint mismatch")
 require(
     publisher_id == gateway_publisher,
     f"publisher id mismatch: Android={publisher_id}, gateway={gateway_publisher}",

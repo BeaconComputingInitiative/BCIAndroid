@@ -1,0 +1,11 @@
+# BEACON COMPUTING INITIATIVE
+# Developer Seal: CJB-DEV-2026
+# Exact source changes; excludes this manifest itself.
+4cc7ae330dbfe40cbb92d95ae1865bb1208ac464fbee8434b60dc554e6d6c010  .github/workflows/build-android.yml
+c7048e8f6e2f1178513b2be5169a66629a83b9d56f95a9e73548972f24723d45  README.md
+098c719d323f97ed63b1df7b17558f8b992895908213e7e6be5b05219ae500fe  app/build.gradle.kts
+a25e8745145e2b40406ed8ccb40d5017abebff7b6dffaf7dfa94fefdffe2961b  app/src/main/java/org/beaconcomputinginitiative/bciwhisper/broadcast/BroadcastConfig.kt
+5d880fedc35532a75135d78cdbf6c74b0930d2e582b9f55069e3f68a7dce1899  contracts/BCI_CORE_CONTRACT_V1.md
+353c710ce968306631e43820884b4019b6ae2ca4938f0559547d10c6e569efc0  contracts/bci-core-v1.json
+b4574d6654b2b204b5130307d37d61df0cf8fba42506861c27f6e3cbc04e0098  docs/HYGIENE_SHA256SUMS
+1d464ce1d320f9f1d2fb2a26e09b1fed4f94098390aa360004763e9e7a5681eb  scripts/verify-module-contracts.py

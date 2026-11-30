@@ -3,7 +3,7 @@
 # Exact file SHA-256; this manifest excludes its own bytes.
 8150d806c38c5d41c3c4a63725badbab1ad7bc9e72dd2d8dd6e2b7ec1cf81a69  .github/pull_request_template.md
 c2bbbd18699d46e80d8d8247232780ff39ad24ed2332973a3a27da3cd7ba9e22  .github/workflows/repository-hygiene.yml
-572db1adc39d3cf16748adc69414dbb45a8cf1d16f7fa6c4d16791600080204e  README.md
+c7048e8f6e2f1178513b2be5169a66629a83b9d56f95a9e73548972f24723d45  README.md
 78f98ec2da4a84feb988b1baa0cf0e0c48c793bdaf849bf3ab74952402100815  docs/PORTFOLIO_AUDIT.md
 0e09ef7ba58d2cb8327c896ca7afdf2e31dea2dd5fba06f214e9f9e2f0e09d55  docs/REPOSITORY_HYGIENE.md
 5525993864b07a7fede56f44528cfb769cdf19097de7d4257a9754bbb261db90  docs/history/alpha16-guide.md
