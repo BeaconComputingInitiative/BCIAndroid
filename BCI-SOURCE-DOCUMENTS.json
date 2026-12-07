@@ -1,0 +1,758 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0003",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0003-D000005-R0001",
+  "repository": "BeaconComputingInitiative/BCIAndroid",
+  "snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [
+    {
+      "path": "docs/history/commits-01.md",
+      "kind": "historical_commit_ledger",
+      "sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87"
+    },
+    {
+      "path": "docs/history/commits-02.md",
+      "kind": "historical_commit_ledger",
+      "sha256": "fccb64ff66d4b91d478b622ad17353ef3c319497c8a3d272bce206307b281027"
+    },
+    {
+      "path": "docs/history/commits-03.md",
+      "kind": "historical_commit_ledger",
+      "sha256": "1b6de673bdb2cc3d49e3ef9bfc3d8787fe7b0ee9fa996d142900a5b994526826"
+    }
+  ],
+  "coverage": {
+    "documents_hashed": 11,
+    "unresolved_original_creation_dates": 11,
+    "alignment_counts": {
+      "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG": 4,
+      "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP": 4,
+      "DEVELOPER_OR_HISTORY_LOG_SOURCE": 3
+    }
+  },
+  "documents": [
+    {
+      "path": ".github/pull_request_template.md",
+      "project_number": "P0003",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "8150d806c38c5d41c3c4a63725badbab1ad7bc9e72dd2d8dd6e2b7ec1cf81a69",
+      "bytes": 538,
+      "github_blob_sha": "9e37e1c9b8d262e5833fbc75a88dfcf3d7535458",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "README.md",
+      "project_number": "P0003",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c7048e8f6e2f1178513b2be5169a66629a83b9d56f95a9e73548972f24723d45",
+      "bytes": 3820,
+      "github_blob_sha": "f23ca6e6e5eff3a2705c23da5318d02ae24a582f",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1db36439e0552a9588cdd5adf5cca98febed609c",
+          "author_date": "2026-11-30T10:37:37Z",
+          "committer_date": "2026-11-30T10:37:37Z",
+          "subject": "BCI Android alpha21: route shared bciwhisper-main stream, preserve rollback, build APK with integrity manifest"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "23c07c0d37a00d41c258b2652e64df7f3e695f45",
+          "author_date": "2026-10-17T19:07:36Z",
+          "committer_date": "2026-10-17T19:07:36Z",
+          "subject": "Add BCIWhisper Android phase 1 port"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 14,
+            "excerpt": "| [`27d7f38be0`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/27d7f38be0baf8ad2c22b74654bb4236fd77f5b2) | BCIAndroid Alpha 16: improve GUI responsiveness | 5 | 1206 / 279 | `f07b2f1388d2` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 21,
+            "excerpt": "| [`416b21cf6e`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/416b21cf6e5bab2650b299a8273f8dbaf0116043) | Add dedicated BCIAndroid live gateway | 8 | 1300 / 1 | `04a04f608c00` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 22,
+            "excerpt": "| [`9c05aaa3a2`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/9c05aaa3a211c9031747b325fcc09e4b2626a08a) | Balance transcription against real-time Android audio workloads | 6 | 200 / 20 | `3f3437245bc7` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 23,
+            "excerpt": "| [`73a9f29dfc`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/73a9f29dfc6da6ae166d0f6b24aa4a578d095b92) | Establish standalone BCIAndroid build and release pipeline | 5 | 264 / 6 | `6154ad97eb28` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 24,
+            "excerpt": "| [`ebb58a085c`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/ebb58a085c9098db97cb178c4f0a24c7006b7971) | Add secure Android release-signing workflow | 2 | 45 / 0 | `f6289ad8b490` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 26,
+            "excerpt": "| [`41f32a0491`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/41f32a049186ebd9ea7acb201604ebde4f8456eb) | Anchor Android lock to specific signal and track adaptive isolation | 6 | 749 / 146 | `ad2fb37dff85` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 27,
+            "excerpt": "| [`721867bdb2`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/721867bdb204f87e075279068a0d727ea8c75889) | Optimize Android input paths for weak-signal capture | 6 | 290 / 9 | `ee5a238327c3` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 28,
+            "excerpt": "| [`075acc0f89`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/075acc0f89d0657935c1ff48202b653b469ededa) | Add baseline and per-lock dBFS telemetry to Android alpha 8 | 5 | 78 / 10 | `6214bb26899d` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 29,
+            "excerpt": "| [`37beacbf9c`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/37beacbf9c07d1147e16c97cf356158af84438e6) | Add animated native 3D spectrum to Android alpha 7 | 6 | 402 / 6 | `a161b53a271b` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 30,
+            "excerpt": "| [`0219c302a7`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/0219c302a7a9f16a93289294abaaeee94c81d207) | Port spectral lock reconstruction and mastering to Android alpha 6 | 6 | 1212 / 185 | `81de4ef28ab0` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 33,
+            "excerpt": "| [`d73861b5d9`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/d73861b5d9304c9dbf1516102ca89d92a3bb091f) | Add Bluetooth headset microphone source to Android | 6 | 358 / 18 | `bba89790182c` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 35,
+            "excerpt": "| [`5700b7cd92`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/5700b7cd92ff24ecf55514d61691009db66735a5) | Add whisper.cpp offline transcription to Android alpha 4 | 8 | 436 / 12 | `bc8b3446e520` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 36,
+            "excerpt": "| [`5e75f58979`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/5e75f5897965ef24dea798441f1d26763d433abb) | Document Android detector and recording port | 1 | 23 / 2 | `b17a31a46a21` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 42,
+            "excerpt": "| [`caf7248ed5`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/caf7248ed56cd2b8ab491cb42c8a75f98702600e) | Add secure Android Go Live publisher and mobile gateway path | 7 | 1150 / 194 | `28d696c90c64` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 43,
+            "excerpt": "| [`0540727b3b`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/0540727b3bfc69e02bc11ea22fa6824bb4685076) | Harden Android permissions and finalize BCI mobile branding | 11 | 329 / 46 | `4600b2215c9d` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 46,
+            "excerpt": "| [`33ad40b6cb`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/33ad40b6cb87a0b25c22595dde63c4ae628bdd92) | Apply BCI typography system to Android UI | 8 | 96 / 12 | `d6c75f36c900` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 47,
+            "excerpt": "| [`514064fde0`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/514064fde097b855890462bca0b4ac9ab48418f1) | Use Android API 36 for reliable CI packaging | 2 | 2 / 2 | `7ad47c31b2ad` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 48,
+            "excerpt": "| [`013ccaa465`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/013ccaa465bc33adc1adfd7b20f48d9e36611ab3) | Refine Android UX and harden APK build workflow | 2 | 380 / 106 | `ba3d7432282b` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 49,
+            "excerpt": "| [`23c07c0d37`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/23c07c0d37a00d41c258b2652e64df7f3e695f45) | Add BCIWhisper Android phase 1 port | 11 | 662 / 0 | `fcff66ebd9d9` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "app/src/main/cpp/whisper/CMakeLists.txt",
+      "project_number": "P0003",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c659f70132b192b98b26e0f66a754badea1281330b8e2d3a50cdf0edad84f17f",
+      "bytes": 1258,
+      "github_blob_sha": "a99d20f410aefd5ee8ff598ab81d644829f03b07",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ec1d55747651745e77c8e033793bb0bc765e001f",
+          "author_date": "2026-10-22T09:43:50Z",
+          "committer_date": "2026-10-22T09:43:50Z",
+          "subject": "BCIAndroid Alpha 17: Oboe capture and OpenGL ES spectrum"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "5700b7cd92ff24ecf55514d61691009db66735a5",
+          "author_date": "2026-10-17T19:51:10Z",
+          "committer_date": "2026-10-17T19:51:10Z",
+          "subject": "Add whisper.cpp offline transcription to Android alpha 4"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 13,
+            "excerpt": "| [`ec1d557476`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/ec1d55747651745e77c8e033793bb0bc765e001f) | BCIAndroid Alpha 17: Oboe capture and OpenGL ES spectrum | 10 | 1767 / 958 | `d01000fd501b` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 16,
+            "excerpt": "| [`cf4dad3e0b`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/cf4dad3e0b5e95c6ad82a164a8fe271b34008123) | BCIAndroid Alpha 15: move transcription hot path to C++ | 9 | 799 / 304 | `58858be40775` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 31,
+            "excerpt": "| [`f713d4f57f`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/f713d4f57ff7330654421d48a74d43a76b75b303) | Pin Android whisper.cpp to v1.9.4 release | 2 | 2 / 3 | `f9e0d0a86f80` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 32,
+            "excerpt": "| [`48b3bb3280`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/48b3bb3280b0689776f1cd0083b205e4c8713426) | Link whisper.cpp aneforge compatibility source on Android | 1 | 1 / 0 | `a1241d16d456` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 34,
+            "excerpt": "| [`4bc7f355a9`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/4bc7f355a9fe3719257954255c21314b57884a98) | Define pinned whisper.cpp version for Android native build | 1 | 5 / 1 | `b96a488232d5` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 35,
+            "excerpt": "| [`5700b7cd92`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/5700b7cd92ff24ecf55514d61691009db66735a5) | Add whisper.cpp offline transcription to Android alpha 4 | 8 | 436 / 12 | `bc8b3446e520` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "contracts/BCI_CORE_CONTRACT_V1.md",
+      "project_number": "P0003",
+      "document_number": "D000010",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000010-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "5d880fedc35532a75135d78cdbf6c74b0930d2e582b9f55069e3f68a7dce1899",
+      "bytes": 13522,
+      "github_blob_sha": "93444a2e71e73f50f23bcf3cf1499e5bc81b3286",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "1db36439e0552a9588cdd5adf5cca98febed609c",
+          "author_date": "2026-11-30T10:37:37Z",
+          "committer_date": "2026-11-30T10:37:37Z",
+          "subject": "BCI Android alpha21: route shared bciwhisper-main stream, preserve rollback, build APK with integrity manifest"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "57291e40c0f56925913b502c4d422edea5eb715c",
+          "author_date": "2026-10-22T22:38:28Z",
+          "committer_date": "2026-10-22T22:38:28Z",
+          "subject": "BCIAndroid Alpha 20: verbose core contract and robust error handling"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 10,
+            "excerpt": "| [`57291e40c0`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/57291e40c0f56925913b502c4d422edea5eb715c) | BCIAndroid Alpha 20: verbose core contract and robust error handling | 10 | 2245 / 36 | `2dbec1d9ac0a` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/PORTFOLIO_AUDIT.md",
+      "project_number": "P0003",
+      "document_number": "D000011",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000011-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "78f98ec2da4a84feb988b1baa0cf0e0c48c793bdaf849bf3ab74952402100815",
+      "bytes": 5342,
+      "github_blob_sha": "26d49d3ad9ef37b0b260813a7c87562527c9d897",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/REPOSITORY_HYGIENE.md",
+      "project_number": "P0003",
+      "document_number": "D000012",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000012-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "0e09ef7ba58d2cb8327c896ca7afdf2e31dea2dd5fba06f214e9f9e2f0e09d55",
+      "bytes": 3606,
+      "github_blob_sha": "087d2952f0884b0ea5065e25d0939111aea4fd78",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/history/alpha16-guide.md",
+      "project_number": "P0003",
+      "document_number": "D000013",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000013-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "5525993864b07a7fede56f44528cfb769cdf19097de7d4257a9754bbb261db90",
+      "bytes": 13015,
+      "github_blob_sha": "b71e6f1e2068b3fe241cd5259f6c73666021b39d",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DOCUMENT_REFERENCE_IN_AVAILABLE_LOG",
+        "latest_document_change_explicitly_covered": false,
+        "references": [],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    },
+    {
+      "path": "docs/history/commits-01.md",
+      "project_number": "P0003",
+      "document_number": "D000014",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000014-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+      "bytes": 17052,
+      "github_blob_sha": "d9ace0d1aa68afb4e7d013ac6996fa5e4462e8a1",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "docs/history/commits-02.md",
+      "project_number": "P0003",
+      "document_number": "D000015",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000015-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "fccb64ff66d4b91d478b622ad17353ef3c319497c8a3d272bce206307b281027",
+      "bytes": 16586,
+      "github_blob_sha": "76a17160be848abc71aab531bbaa42fb5b2417e1",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "docs/history/commits-03.md",
+      "project_number": "P0003",
+      "document_number": "D000016",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000016-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "1b6de673bdb2cc3d49e3ef9bfc3d8787fe7b0ee9fa996d142900a5b994526826",
+      "bytes": 5216,
+      "github_blob_sha": "cf97f7c0af7bdc39ec8638e9d8318464b97f8146",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "e32c023138f5370cbbe2430228b6531a606c173a",
+          "author_date": "2026-10-27T03:37:11Z",
+          "committer_date": "2026-10-27T03:37:11Z",
+          "subject": "docs: streamline portfolio and consolidate repository maintenance"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "DEVELOPER_OR_HISTORY_LOG_SOURCE",
+        "references": [],
+        "note": "This log is preserved and hashed as source evidence; its entries are checked against available Git history where referenced by other documents."
+      }
+    },
+    {
+      "path": "gateway/README.md",
+      "project_number": "P0003",
+      "document_number": "D000017",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0003-D000017-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "4d450f1516dbfd8ca4dd036d438f4336045e6929d78758ffdacff85c77a510e2",
+      "bytes": 3014,
+      "github_blob_sha": "00fce2d17549c77a793dfa6f923019f58a08fe6b",
+      "source_snapshot_commit": "5d22e012b553c2205694cefe55a05bdb54277d0b",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "31eb9f527e0def49c428145b49f0b46725376e92",
+          "author_date": "2026-10-22T13:27:07Z",
+          "committer_date": "2026-10-22T13:27:07Z",
+          "subject": "BCIAndroid Alpha 18: live transcription in public stream player"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "416b21cf6e5bab2650b299a8273f8dbaf0116043",
+          "author_date": "2026-10-17T21:52:26Z",
+          "committer_date": "2026-10-17T21:52:26Z",
+          "subject": "Add dedicated BCIAndroid live gateway"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "REFERENCED_WITHOUT_VERIFIABLE_TIMESTAMP",
+        "latest_document_change_explicitly_covered": false,
+        "references": [
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 12,
+            "excerpt": "| [`31eb9f527e`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/31eb9f527e0def49c428145b49f0b46725376e92) | BCIAndroid Alpha 18: live transcription in public stream player | 15 | 2132 / 90 | `486090384efb` |",
+            "document_path_mentioned": false
+          },
+          {
+            "log_path": "docs/history/commits-01.md",
+            "log_sha256": "24649edd4c3dafacd64aca2906a2fe35cf6adfaf07466ebf5476baa9521bab87",
+            "log_kind": "historical_commit_ledger",
+            "line": 21,
+            "excerpt": "| [`416b21cf6e`](https://github.com/BeaconComputingInitiative/BCIAndroid/commit/416b21cf6e5bab2650b299a8273f8dbaf0116043) | Add dedicated BCIAndroid live gateway | 8 | 1300 / 1 | `04a04f608c00` |",
+            "document_path_mentioned": false
+          }
+        ],
+        "timestamp_matches": [],
+        "conflicts": [],
+        "note": "A referenced release/event date is not assumed to be document creation. Historical ledgers can be incomplete. Matching metadata is not independent proof of every narrative claim."
+      }
+    }
+  ]
+}
